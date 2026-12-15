@@ -1,0 +1,139 @@
+{
+  "tấm cám": {
+    "cacheVersion": 3,
+    "bookThemeTag": "Truyện cổ tích Tấm Cám",
+    "secretKeyword": "CÁ BỐNG",
+    "keywordHint": "Người bạn nhỏ ở giếng nước từng bị mẹ con Cám hãm hại.",
+    "keywordExplanation": "Cá bống là người bạn thân thiết của Tấm, sau khi bị mẹ con Cám ăn thịt đã hóa thành các lọ xương chôn dưới chân giường.",
+    "illustrationEmoji": "🐟🌾👡",
+    "illustrationCaption": "Cô Tấm hiền lành trải qua nhiều bất hạnh trước khi tìm được hạnh phúc đích thực.",
+    "illustrationImageUrl": "https://covers.openlibrary.org/b/id/7014101-L.jpg",
+    "sceneTheme": "folktale_tamcam",
+    "sourceOrigin": "wikipedia",
+    "sourceSummaryTitle": "Tấm Cám",
+    "sourceUrl": "https://vi.wikipedia.org/wiki/T%E1%BA%A5m_C%C3%A1m",
+    "pieces": [
+      {
+        "id": 1,
+        "pieceTitle": "Thử thách đầu tiên",
+        "question": "Mẹ con Cám đã lừa Tấm trút sạch giỏ tôm tép bằng cách nào?",
+        "options": [
+          "Bảo Tấm đi hái thêm rau",
+          "Bảo Tấm lội xuống ao hụp tóc cho sâu kẻo về mẹ mắng",
+          "Bảo Tấm đi chăn trâu đồng xa",
+          "Đánh tráo giỏ khi Tấm đang ngủ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cám đã lừa Tấm xuống ao hụp tóc sâu để trút hết tép sang giỏ của mình."
+      },
+      {
+        "id": 2,
+        "pieceTitle": "Người bạn dưới giếng",
+        "question": "Theo lời Bụt dặn, Tấm đã nuôi con cá bống ở đâu?",
+        "options": [
+          "Thả xuống giếng",
+          "Thả xuống ao làng",
+          "Nuôi trong chậu nước",
+          "Thả xuống sông lớn"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bụt bảo Tấm đem con cá bống về nhà thả xuống giếng mà nuôi."
+      },
+      {
+        "id": 3,
+        "pieceTitle": "Ngày hội lớn",
+        "question": "Khi đi trẩy hội, Tấm đã đánh rơi vật gì ở chỗ lội nước?",
+        "options": [
+          "Chiếc yếm đỏ",
+          "Chiếc khăn nhiễu",
+          "Một chiếc giày thêu",
+          "Bộ áo mớ ba"
+        ],
+        "correctIndex": 2,
+        "explanation": "Khi phóng ngựa qua chỗ lội, Tấm đã đánh rơi một chiếc giày thêu xuống nước."
+      },
+      {
+        "id": 4,
+        "pieceTitle": "Sự hóa thân",
+        "question": "Sau khi bị ngã cây cau chết, Tấm đã hóa thân thành loài vật nào đầu tiên?",
+        "options": [
+          "Chim vàng anh",
+          "Cây xoan đào",
+          "Chim cu gáy",
+          "Quả thị vàng"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tấm chết hóa thành chim vàng anh bay về vườn ngự trong cung."
+      }
+    ],
+    "cachedAt": "2026-12-15T08:31:05.941Z"
+  },
+  "búp sen xanh": {
+    "cacheVersion": 3,
+    "bookThemeTag": "Tiểu thuyết lịch sử",
+    "secretKeyword": "BẾN NHÀ RỒNG",
+    "keywordHint": "Nơi diễn ra cuộc chia tay lịch sử đánh dấu bước ngoặt ra đi tìm đường cứu nước của người thanh niên Nguyễn Tất Thành.",
+    "keywordExplanation": "Từ Bến Nhà Rồng vào ngày 5 tháng 6 năm 1911, người thanh niên Nguyễn Tất Thành đã chính thức bước lên con tàu rời Tổ quốc để bắt đầu hành trình tìm đường giải phóng dân tộc.",
+    "illustrationEmoji": "🚢🇻🇳🌸",
+    "illustrationCaption": "Hình ảnh người thanh niên Nguyễn Tất Thành bước chân lên con tàu tại Bến Nhà Rồng để bắt đầu hành trình vạn dặm cứu nước.",
+    "sceneTheme": "history_hero",
+    "sourceOrigin": "wikipedia",
+    "sourceSummaryTitle": "Búp sen xanh",
+    "sourceUrl": "https://vi.wikipedia.org/wiki/B%C3%BAp_sen_xanh",
+    "pieces": [
+      {
+        "id": 1,
+        "pieceTitle": "Quê hương tuổi thơ",
+        "question": "Chủ tịch Hồ Chí Minh (khi nhỏ tên là Nguyễn Sinh Cung) cất tiếng khóc chào đời tại đâu?",
+        "options": [
+          "Làng Sen quê nội",
+          "Làng Hoàng Trù quê ngoại",
+          "Kinh thành Huế cổ kính",
+          "Đình Dương Nổ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Theo tiểu thuyết, Nguyễn Sinh Cung cất tiếng khóc chào đời tại làng Hoàng Trù quê ngoại, xứ Nghệ."
+      },
+      {
+        "id": 2,
+        "pieceTitle": "Tác giả tác phẩm",
+        "question": "Ai là tác giả của cuốn tiểu thuyết nổi tiếng 'Búp sen xanh'?",
+        "options": [
+          "Nhà văn Sơn Tùng",
+          "Nhà văn Tô Hoài",
+          "Nhà văn Đoàn Giỏi",
+          "Nhà văn Nguyên Hồng"
+        ],
+        "correctIndex": 0,
+        "explanation": "Búp sen xanh là tiểu thuyết đầu tiên viết về Chủ tịch Hồ Chí Minh của nhà văn Sơn Tùng."
+      },
+      {
+        "id": 3,
+        "pieceTitle": "Hành trình niên thiếu",
+        "question": "Theo dòng cốt truyện, Nguyễn Sinh Cung và gia đình đã có thời gian sinh sống, học tập tại địa danh nào tiếp theo?",
+        "options": [
+          "Thủ đô Hà Nội",
+          "Sài Gòn hoa lệ",
+          "Kinh thành Huế",
+          "Bến cảng Nhà Rồng"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tác phẩm tái hiện quãng đời niên thiếu của Nguyễn Tất Thành gắn liền với kinh thành Huế cổ kính, sông Hương và các ngôi trường tại đây."
+      },
+      {
+        "id": 4,
+        "pieceTitle": "Lời đề từ ý nghĩa",
+        "question": "Lời đề từ nổi tiếng của tác giả Sơn Tùng trong Búp sen xanh nhấn mạnh yếu tố nào là khởi thủy tạo nên nhân cách con người?",
+        "options": [
+          "Sự giàu có và địa vị xã hội",
+          "Trường lớp và sách vở hiện đại",
+          "Truyền thống gia đình và quê hương",
+          "Sự may mắn trên đường đời"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lời đề từ khẳng định: Các bậc thiên tài không có sẵn, chính truyền thống gia đình, quê hương là khởi thủy tạo nên những tính cách đầu tiên."
+      }
+    ],
+    "cachedAt": "2026-12-15T08:31:14.802Z"
+  }
+}

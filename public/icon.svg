@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#FFFFFF" />
+  <rect x="8" y="8" width="496" height="496" rx="104" fill="none" stroke="#E2E8F0" stroke-width="4" />
+  <!-- FPT Three Slanted Color Blocks -->
+  <g transform="translate(88, 124)">
+    <!-- Blue F block -->
+    <path d="M52,24 H116 L98,128 C94,148 76,162 56,162 H10 L28,58 C32,38 38,24 52,24 Z" fill="#0F5CA8" />
+    <path d="M44,72 H92 L89,88 H56 L53,104 H82 L79,120 H50 L46,144 H32 L44,72 Z" fill="#FFFFFF" />
+    <!-- Orange P block -->
+    <path d="M148,0 H212 L188,162 C184,182 166,196 146,196 H100 L124,34 C128,14 134,0 148,0 Z" fill="#F37021" />
+    <path d="M138,72 H178 C188,72 193,80 191,92 L189,104 C187,116 179,122 168,122 H144 L140,144 H126 L138,72 Z M148,88 L146,106 H168 C173,106 175,103 176,97 C177,91 175,88 170,88 H148 Z" fill="#FFFFFF" />
+    <!-- Green T block -->
+    <path d="M244,24 H308 L290,128 C286,148 268,162 248,162 H202 L220,58 C224,38 230,24 244,24 Z" fill="#00A651" />
+    <path d="M226,72 H292 L289,88 H264 L254,144 H240 L250,88 H223 L226,72 Z" fill="#FFFFFF" />
+  </g>
+  <!-- FPT SCHOOLS orange label -->
+  <text
+    x="256"
+    y="392"
+    text-anchor="middle"
+    fill="#F37021"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="900"
+    font-size="52"
+    letter-spacing="1.5"
+  >
+    FPT SCHOOLS
+  </text>
+</svg>
